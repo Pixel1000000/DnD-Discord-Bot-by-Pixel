@@ -1,0 +1,27 @@
+{
+  "name": "dnd-discord-bot-by-pixel",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy": "node src/deploy-commands.js",
+    "start": "node src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pixel1000000/DnD-Discord-Bot-by-Pixel.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Pixel1000000/DnD-Discord-Bot-by-Pixel/issues"
+  },
+  "homepage": "https://github.com/Pixel1000000/DnD-Discord-Bot-by-Pixel#readme",
+  "dependencies": {
+    "discord.js": "^14.26.4",
+    "dotenv": "^17.4.2"
+  }
+}
